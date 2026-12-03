@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=820">
+<title>Wrapping Up Physics Before Christmas - Journals</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="wrap">
+<div id="banner"><img src="images/banner.png" width="780" height="120" alt="banner"></div>
+<div id="nav"><a href="index.html">Home</a> | <a href="index.html#journals">Journals</a> | <a href="journal1.html">Start Reading</a></div>
+<table class="layout"><tr><td class="left">
+<div class="box"><h3>Christian Jess L. Enopre</h3><div class="inner center" style="padding-bottom: 1px;">
+<img src="images/profile.png" width="200" height="200" alt="profile picture">
+<p class="small">BS MST &middot; 1st year<br>01/31/2008<br>Dasmari&ntilde;as, PH</p>
+<p><span class="blink">&#9679;</span> Online now</p></div></div>
+<div class="box"><h3>Now playing</h3>
+  <div class="inner center">
+    <img src="images/album.png" width="70" height="70" align="left" alt="album cover">
+    <p class="song"><b>Feel Good Inc.</b><br>Gorillaz</p>
+    <div style="clear:both"></div>
+    <audio id="song" src="music/feelgood.mp3" loop></audio>
+    <div class="player">
+      <input type="range" id="seek" value="0" min="0" max="100" step="0.1">
+      <button type="button" id="pp">&#9654;</button>
+      <span id="time">0:00 / 0:00</span>
+    </div>
+  </div>
+</div>
+<script>
+var a = document.getElementById('song'), pp = document.getElementById('pp');
+var seek = document.getElementById('seek'), time = document.getElementById('time');
+function f(s) { s = Math.floor(s || 0); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
+pp.onclick = function () {
+  if (a.paused) { a.play(); pp.innerHTML = '&#10074;&#10074;'; } else { a.pause(); pp.innerHTML = '&#9654;'; }
+};
+a.ontimeupdate = function () {
+  seek.value = a.duration ? a.currentTime / a.duration * 100 : 0;
+  time.innerHTML = f(a.currentTime) + ' / ' + f(a.duration);
+};
+a.onloadedmetadata = a.ontimeupdate;
+seek.oninput = function () { a.currentTime = seek.value / 100 * a.duration; };
+</script>
+<div class="box"><h3>All Journals</h3><div class="inner"><ul><li><a href="journal1.html">#1 Science Through Science</a></li><li><a href="journal2.html">#2 The Dawn of a New Era, or a Pandora&#x27;s Box?</a></li><li><a href="journal3.html">#3 The Great European Sojourn</a></li><li><a href="journal4.html">#4 The Man, The Myth, The Legend</a></li><li><a href="journal5.html">#5 IN-HEAT: Probing the History of Heat Leading to Thermodynamics</a></li><li><a href="journal6.html">#6 Maxwell the Ampharos</a></li><li><a href="journal7.html"><b>#7 Wrapping Up Physics Before Christmas</b></a></li></ul></div></div></td><td class="right"><div class="box"><h3>Journal Entry #7</h3><div class="inner article">
+<h1>Wrapping Up Physics Before Christmas</h1>
+<div class="meta">by Christian Jess L. Enopre &middot; Journal Entry #7 &middot; W16 (Final) &middot; Group 4</div>
+
+
+
+
+<p>To write a final journal as a first-year student at my dream university is both a privilege and a reminder of the person I need to be. I am burdened with a glorious purpose for the university, and for all of us. The whole course has expanded my knowledge base, and taught me ideals beyond the classroom on how to probe the physical world. As this is also the last topic, I see it fit to simply express how I feel about the overall course and our recent activities as we ended the semester.</p>
+<h2>What I learned</h2>
+<ul>
+<li><p>Our initial preliminary activity &amp; became the avenue for most of my knowledge for this week’s lesson. It consisted of necessary knowledge relating to the nature of light, separated by parts. As the lessons won’t be the focus of this journal, I would only then give a brief overview of what I learned.</p></li>
+<li><p>Young’s double slit experiment demonstrated that light behaves like a wave. During this time, Newton’s corpuscular theory was dominant at the time, but through the interference pattern and fringes, it initially disproved the idea of light as a stream of marbles or corpuscles. Figure 1 recreated Young’s experiment where a light passes through two narrow slits, revealing the interference patterns. By placing the first crosshair of the wave meter on the far end without interference, small oscillations appear. However, large wave oscillations appear in the middle bright areas (Figure 1) which indicate constructive interference.</p></li>
+</ul>
+
+<div class="wide"><img src="images/j7/image2.jpg" alt="" style="width:100%;max-width:345px"></div>
+<p class="caption"><strong>Figure 1:</strong> Wave interference pattern of visible light (high frequency) from two slits, with an electrical field over time. From PhET interactive simulations.</p>
+
+<ul>
+<li>Despite corpuscular theory being disproven, it was essentially reborn through the <u>Quantum Revolution</u> whose key proponent is Albert Einstein through the photoelectric effect, where instead of envisioning light as marbles or corpuscles, light particles are massless packets of electromagnetic energy called photons (Figure 2).</li>
+</ul>
+
+<div class="wide"><img alt="" src="images/j7/image1.jpg" style="width:100%;max-width:422px"/></div>
+<p class="caption"><strong>Figure 2:</strong> Light as particles indicated through photoelectric effect.</p>
+
+<h2>I suggest</h2>
+<ul>
+<li>preliminary activities for future courses such as those conducted in the recent modules.</li>
+</ul>
+<h2>I feel</h2>
+<ul>
+<img src="images/j7/image3.jpg" class="pic" style="width:200px" alt="">
+<li><p>After these lessons, we had group reports and a quiz bee before our final exams to wrap the semester. Everybody, myself included, enjoyed the quiz bee. An image on the right shows our unwavering passion to win and to answer the questions from the quiz bee. The whole room was filled with excitement and laughter as we fought towards getting the highest score. The most memorable moment during the quiz bee for me was during the “Guess Who?” portion where Dr. Nica hinted that the physicist is handsome. And as the straightest man possible, of course I had a crush on that handsome physicist known as the father of Thermodynamics: Sadi Carnot.</p></li>
+<li><p>To wrap up the course, we had our final exam last Friday. Overall, I feel thrilled with both the class and the subject in general. The course truly succeeded in its goal of helping me appreciate the historical development of physics. I am excited to probe physics more as a physics major, and I am happy towards seeing my fellow MSTs every Wednesday and Friday. May we all live a university life full of knowledge and virtue.</p></li>
+</ul>
+<div class="wide"><img alt="" src="images/j7/image4.jpg" style="width:100%;max-width:424px"/></div><br>
+<h1 style="text-align: center;">THANK YOU DR. NICA!<br><br></h1>
+<div class="refs"><h2>References</h2><p><a href="https://excelschools.net/sims/html/wave-interference/latest/wave-interference_all.html?locale=en" target="_blank" rel="noopener"><u>https://excelschools.net/sims/html/wave-interference/latest/wave-interference_all.html?locale=en</u></a> <a href="https://sciencenotes.org/photoelectric-effect/" target="_blank" rel="noopener"><u>https://sciencenotes.org/photoelectric-effect/</u></a></p></div>
+
+
+
+
+
+<div class="pager"><span class="next"><a href="index.html">Back to home &raquo;</a></span><a href="journal6.html">&laquo; Previous entry</a></div></div></div></td></tr></table>
+<div id="footer">&copy; 2026 Christian Jess L. Enopre &middot; University of the Philippines - Los Ba&ntilde;os</div>
+</div></body></html>
